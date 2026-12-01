@@ -15,12 +15,23 @@ asset from a release, not the "Source code" archives GitHub adds automatically.
 
 ## What it does
 
+- Match night: the build-up before every match and the night after it, from your
+  rating and the press room to the dressing room
+- Today, on My Career: what changed since your last save and what needs you now
+- Moment cards for your career's peaks, saved as pictures to share
+- Storylines in chapters, each with a choice, judged by how you play
+- Have a word with the manager: ask him to build the side round you, written to
+  the club's Game Plan in the running game for a four-match trial
+- The game's own contract offers, read from your save
 - Messages from your manager, agent, teammates, family and coaches, and decisions
   waiting for you, plus a dressing-room chat after every match
 - A living world: a social feed and a newspaper that react to every match, the
   press, sponsors whose deals move your following, and the national team
 - AI clubs that buy, sell and loan players, with each transfer window's moves in
   World > Transfers
+- Form Watch: every nation's players by form, and where you stand for a call-up
+- World injuries (optional): players at every club get injured on the calendar, never you
+- Press writing with AI (optional, your own key or a server on your computer)
 - Club and national rankings, the game's individual awards, worldwide top scorers
   and assist providers across every competition, and every honour your player wins
 - Small attribute boosts from training, sponsors and honours, written only to your
@@ -37,9 +48,9 @@ asset from a release, not the "Source code" archives GitHub adds automatically.
 - Regens with newblood: retired players come back with new names, faces and potential
 - Works with FL Mod Studio, its FL27 Gigapack included (Settings > FL Mod Studio)
 - Updates itself from this page, checked against the published checksum
-- In English, Spanish, Portuguese, French, Italian, German, Polish, Russian,
-  Indonesian, Turkish, Vietnamese, Arabic, Thai, Japanese and Simplified Chinese
-  (Settings > Language), stories and messages included
+- In English, Spanish, Portuguese, French, Italian, German, Polish, Greek, Russian,
+  Indonesian, Turkish, Vietnamese, Arabic, Thai, Japanese, Korean and Simplified
+  Chinese (Settings > Language), stories and messages included
 - Player faces from the game in squad rows, rival cards and messages, or a PNG
   of your own
 
