@@ -29,6 +29,8 @@ asset from a release, not the "Source code" archives GitHub adds automatically.
   press, sponsors whose deals move your following, and the national team
 - AI clubs that buy, sell and loan players, with each transfer window's moves in
   World > Transfers
+- World > Teams: the Team of the Week, Month and Season and an all-time XI from every
+  match in your save, player ratings and the award races, with your place in each
 - Form Watch: every nation's players by form, and where you stand for a call-up
 - World injuries (optional): players at every club get injured on the calendar, never you
 - Press writing with AI (optional, your own key or a server on your computer)
@@ -46,7 +48,7 @@ asset from a release, not the "Source code" archives GitHub adds automatically.
 - Reads your save and writes to it only for a loan, when you accept one and when you
   come home, after backing it up and with Football Life closed
 - Regens with newblood: retired players come back with new names, faces and potential
-- Works with FL Mod Studio, its FL27 Gigapack included (Settings > FL Mod Studio)
+- Works with FL Mod Studio 0.4.0 and 0.4.1, its FL27 Gigapack included (Settings > FL Mod Studio)
 - Updates itself from this page, checked against the published checksum
 - In English, Spanish, Portuguese, French, Italian, German, Polish, Greek, Russian,
   Indonesian, Turkish, Vietnamese, Arabic, Thai, Japanese, Korean and Simplified
@@ -90,7 +92,7 @@ Prologue is free and always will be. If you would like to support it, you can
 
 ## License
 
-Free for personal, non-commercial use under the
+Copyright 2026 ahmadsk-cell. Free for personal, non-commercial use under the
 [PolyForm Noncommercial License 1.0.0](LICENSE).
 
 Fan-made. Not affiliated with Konami, SmokePatch or the Football Life team.
