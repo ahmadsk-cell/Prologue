@@ -23,6 +23,10 @@ asset from a release, not the "Source code" archives GitHub adds automatically.
 - Have a word with the manager: ask him to build the side round you, written to
   the club's Game Plan in the running game for a four-match trial
 - The game's own contract offers, read from your save
+- Court a club for a transfer: your agent sounds them out quietly or you praise them
+  in the press, and your club fines or suspends you if it finds out. You agree terms,
+  then your club haggles over the fee, add-ons and your release clause, with the news
+  at every step
 - Messages from your manager, agent, teammates, family and coaches, and decisions
   waiting for you, plus a dressing-room chat after every match
 - A living world: a social feed and a newspaper that react to every match, the
@@ -45,8 +49,8 @@ asset from a release, not the "Source code" archives GitHub adds automatically.
   in front
 - Your overall worked out from your attributes in the running game, as Football Life
   works it out
-- Reads your save and writes to it only for a loan, when you accept one and when you
-  come home, after backing it up and with Football Life closed
+- Reads your save and writes to it only for a loan or a transfer you agreed, after
+  backing it up and with Football Life closed
 - Regens with newblood: retired players come back with new names, faces and potential
 - Works with FL Mod Studio 0.4.0 and 0.4.1, its FL27 Gigapack included (Settings > FL Mod Studio)
 - Updates itself from this page, checked against the published checksum
