@@ -37,7 +37,17 @@ asset from a release, not the "Source code" archives GitHub adds automatically.
   match in your save, player ratings and the award races, with your place in each
 - Form Watch: every nation's players by form, and where you stand for a call-up
 - World injuries (optional): players at every club get injured on the calendar, never you
-- Press writing with AI (optional, your own key or a server on your computer)
+- Your own press corps: journalists and papers from where your club plays, men and
+  women from ten regions, who remember how you answered them; a parting word when you
+  leave a club and a first interview when you arrive
+- Press writing with AI (optional, your own key or a server on your computer): people
+  sound like themselves, know the opponent and the league, can hold you to what you
+  said on the record, and you can type your own answers; Press volume sets how much
+  is written
+- Match Marks (optional): Touchline's position-aware match ratings in place of the
+  game's, in Prologue and in Football Life itself
+- Wage pressure (optional): a wage far above your team-mates' strains the dressing
+  room at a small club
 - Club and national rankings, the game's individual awards, worldwide top scorers
   and assist providers across every competition, and every honour your player wins
 - Small attribute boosts from training, sponsors and honours, written only to your
