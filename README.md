@@ -20,8 +20,10 @@ asset from a release, not the "Source code" archives GitHub adds automatically.
 - Today, on My Career: what changed since your last save and what needs you now
 - Moment cards for your career's peaks, saved as pictures to share
 - Storylines in chapters, each with a choice, judged by how you play
-- Have a word with the manager: ask him to build the side round you, written to
-  the club's Game Plan in the running game for a four-match trial
+- Have a word with the manager: ask him to build the side round you, change any
+  team instruction, play you beside a teammate or let you take the penalties, free
+  kicks or corners, written to the club's Game Plan in the running game for a
+  four-match trial
 - The game's own contract offers, read from your save
 - Court a club for a transfer: your agent sounds them out quietly or you praise them
   in the press, and your club fines or suspends you if it finds out. You agree terms,
@@ -36,6 +38,9 @@ asset from a release, not the "Source code" archives GitHub adds automatically.
 - World > Teams: the Team of the Week, Month and Season and an all-time XI from every
   match in your save, player ratings and the award races, with your place in each
 - Form Watch: every nation's players by form, and where you stand for a call-up
+- The national team: a word with the national coach, the level of your nation's
+  players at your position, a surprise call for the form of your life, and a letter
+  from the federation when you are called up
 - World injuries (optional): players at every club get injured on the calendar, never you
 - Your own press corps: journalists and papers from where your club plays, men and
   women from ten regions, who remember how you answered them; a parting word when you
@@ -62,7 +67,7 @@ asset from a release, not the "Source code" archives GitHub adds automatically.
 - Reads your save and writes to it only for a loan or a transfer you agreed, after
   backing it up and with Football Life closed
 - Regens with newblood: retired players come back with new names, faces and potential
-- Works with FL Mod Studio 0.4.0 and 0.4.1, its FL27 Gigapack included (Settings > FL Mod Studio)
+- Works with FL Mod Studio 0.4.0, 0.4.1 and 0.5.0, its FL27 Gigapack included (Settings > FL Mod Studio)
 - Updates itself from this page, checked against the published checksum
 - In English, Spanish, Portuguese, French, Italian, German, Polish, Greek, Russian,
   Indonesian, Turkish, Vietnamese, Arabic, Thai, Japanese, Korean and Simplified
