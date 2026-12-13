@@ -24,7 +24,11 @@ asset from a release, not the "Source code" archives GitHub adds automatically.
   team instruction, play you beside a teammate or let you take the penalties, free
   kicks or corners, written to the club's Game Plan in the running game for a
   four-match trial
-- The game's own contract offers, read from your save
+- The game's own contract offers, read from your save; offers stay within what a club can pay
+- Admin override: pick your club's Game Plan yourself on a tactics board (XI, bench,
+  formation, instructions, captain and set-piece takers), written to the running game
+  and, if you like, written again every match whenever the game puts its own back.
+  Shirt numbers are there too
 - Court a club for a transfer: your agent sounds them out quietly or you praise them
   in the press, and your club fines or suspends you if it finds out. You agree terms,
   then your club haggles over the fee, add-ons and your release clause, with the news
