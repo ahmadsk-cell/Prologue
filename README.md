@@ -66,6 +66,8 @@ asset from a release, not the "Source code" archives GitHub adds automatically.
   above himself keeps a point (Settings > Momentum Shift)
 - Plays well with a controller, handhelds included, and BACK TO GAME puts Football Life
   in front
+- Switch between the game and Prologue from the controller (hold MENU + VIEW) or the
+  keyboard (F7), full screen included; change it in Settings > Controls
 - Your overall worked out from your attributes in the running game, as Football Life
   works it out
 - Reads your save and writes to it only for a loan or a transfer you agreed, after
