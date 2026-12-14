@@ -18,6 +18,9 @@ asset from a release, not the "Source code" archives GitHub adds automatically.
 - Match night: the build-up before every match and the night after it, from your
   rating and the press room to the dressing room
 - Today, on My Career: what changed since your last save and what needs you now
+- Lap of Honour: when a season closes, it is told once over the whole window, from
+  your season and the final table to the dressing room, your silverware, the world and
+  the season ahead, and kept in Legacy > Chronicle to play again
 - Moment cards for your career's peaks, saved as pictures to share
 - Storylines in chapters, each with a choice, judged by how you play
 - Have a word with the manager: ask him to build the side round you, change any
@@ -75,6 +78,8 @@ asset from a release, not the "Source code" archives GitHub adds automatically.
 - Regens with newblood: retired players come back with new names, faces and potential
 - Works with FL Mod Studio 0.4.0, 0.4.1 and 0.5.0, its FL27 Gigapack included (Settings > FL Mod Studio)
 - Updates itself from this page, checked against the published checksum
+- Settings > Logs and diagnostics: a Sider check that explains and fixes sider.ini
+  problems, a one-minute performance measurement and a filled-in bug report
 - In English, Spanish, Portuguese, French, Italian, German, Polish, Greek, Russian,
   Indonesian, Turkish, Vietnamese, Arabic, Thai, Japanese, Korean and Simplified
   Chinese (Settings > Language), stories and messages included
@@ -103,6 +108,11 @@ Setup adds a PrologueCompanion folder with the Prologue program and creates
 newblood (the regen module Touchline also uses), setup adds it and its lines to
 `sider.ini`, backing `sider.ini` up first. Nothing else in `sider.ini` changes.
 Setup never deletes anything and never touches a career you already have.
+
+To remove Prologue, use **Settings > Uninstall Prologue**. It removes the program and,
+where Touchline is not installed, the Sider modules Prologue added, backing `sider.ini`
+up first. Your careers stay unless you choose to remove them, and your game saves are
+never touched.
 
 ## If Windows warns you
 
