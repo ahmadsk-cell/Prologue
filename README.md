@@ -22,6 +22,9 @@ asset from a release, not the "Source code" archives GitHub adds automatically.
   your season and the final table to the dressing room, your silverware, the world and
   the season ahead, and kept in Legacy > Chronicle to play again
 - Moment cards for your career's peaks, saved as pictures to share
+- Advanced stats: after every match your numbers, heat map and a head to head with
+  your direct opponent; your season, your time at the club and your career against
+  the squad, with expected goals when Match analysis is on
 - Storylines in chapters, each with a choice, judged by how you play
 - Have a word with the manager: ask him to build the side round you, change any
   team instruction, play you beside a teammate or let you take the penalties, free
@@ -31,7 +34,10 @@ asset from a release, not the "Source code" archives GitHub adds automatically.
 - Admin override: pick your club's Game Plan yourself on a tactics board (XI, bench,
   formation, instructions, captain and set-piece takers), written to the running game
   and, if you like, written again every match whenever the game puts its own back.
-  Shirt numbers are there too
+  Full control lifts Become a Legend's limits in the running game: the whole team,
+  Cursor Change, the Game Plan during a match and in-match tactics. Forced transfers
+  send any player in the world to any club, made by the game itself at the end of
+  the next game day. Shirt numbers are there too
 - Court a club for a transfer: your agent sounds them out quietly or you praise them
   in the press, and your club fines or suspends you if it finds out. You agree terms,
   then your club haggles over the fee, add-ons and your release clause, with the news
@@ -78,6 +84,9 @@ asset from a release, not the "Source code" archives GitHub adds automatically.
 - Regens with newblood: retired players come back with new names, faces and potential
 - Works with FL Mod Studio 0.4.0, 0.4.1 and 0.5.0, its FL27 Gigapack included (Settings > FL Mod Studio)
 - Updates itself from this page, checked against the published checksum
+- A built-in guide to every page and setting (Settings > Guide, ? or F1), searchable,
+  in every language Prologue speaks
+- Sharp on high-resolution screens: follows Windows' display scaling, 4K included
 - Settings > Logs and diagnostics: a Sider check that explains and fixes sider.ini
   problems, a one-minute performance measurement and a filled-in bug report
 - In English, Spanish, Portuguese, French, Italian, German, Polish, Greek, Russian,
